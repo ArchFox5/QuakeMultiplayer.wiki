@@ -1,0 +1,3 @@
+# Welcome to the Play Tester Wiki
+![image](https://github.com/user-attachments/assets/09f93906-075e-4743-8f1d-949bcbce04bf)
+ This was the very first form sent out for players. This is also the highest score I got out of all 3 of these forms. Despite the thought that it might've been the best iteration, it was not. By v0.01 all stairs were nearly unusable, as it required players to jump to each step. It was clunky and a stark contrast to how the level was supposed to be played. Based off these comments that were left later in the form I ended up changing certain corners to make up for the open space, as well as fixed the stairs.
